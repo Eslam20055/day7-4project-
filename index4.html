@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini Counter</title>
+</head>
+<body>
+  <h2>Mini Counter</h2>
+  <p id="counter">0</p>
+  <button id="minusBtn">-</button>
+  <button id="plusBtn">+</button>
+
+  <script>
+    let count = 0;
+    let counter = document.getElementById("counter");
+    let plus = document.getElementById("plusBtn");
+    let minus = document.getElementById("minusBtn");
+
+    plus.onclick = function() {
+      count++;
+      counter.innerText = count;
+    }
+
+    minus.onclick = function() {
+      count--;
+      counter.innerText = count;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Toggle</title>
+</head>
+<body>
+  <h2>Simple Image Toggle</h2>
+  <img id="myImg" src="https://picsum.photos/id/1015/300/200" width="300">
+  <br><br>
+  <button id="toggleBtn">Change Image</button>
+
+  <script>
+    const images = [
+      "https://picsum.photos/id/1015/300/200", 
+      "https://picsum.photos/id/1025/300/200", 
+      "https://picsum.photos/id/1043/300/200", 
+      "https://picsum.photos/id/1062/300/200"  
+    ];
+
+    let index = 0;
+    const img = document.getElementById("myImg");
+    const btn = document.getElementById("toggleBtn");
+
+    btn.addEventListener("click", () => {
+      index = (index + 1) % images.length;
+      img.src = images[index];
+    });
+  </script>
+</body>
+</html>

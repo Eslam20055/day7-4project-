@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Random Background</title>
+</head>
+<body>
+  <h2>Random Background Color</h2>
+  <button id="colorBtn">Change Color</button>
+
+  <script>
+    const colors = ["red","blue","green","yellow","pink","purple","orange"];
+    const btn = document.getElementById("colorBtn");
+
+    btn.addEventListener("click", () => {
+      const randomIndex = Math.floor(Math.random() * colors.length);
+      document.body.style.backgroundColor = colors[randomIndex];
+    });
+  </script>
+</body>
+</html>

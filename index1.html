@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Items to List</title>
+</head>
+<body>
+  <h2>Add Items to a List</h2>
+  <input type="text" id="itemInput" placeholder="Write something...">
+  <button id="addBtn">Add</button>
+  <button id="resetBtn">Reset</button>
+  <ul id="itemList"></ul>
+
+  <script>
+    const input = document.getElementById("itemInput");
+    const addBtn = document.getElementById("addBtn");
+    const resetBtn = document.getElementById("resetBtn");
+    const list = document.getElementById("itemList");
+
+    addBtn.addEventListener("click", () => {
+      const text = input.value.trim();
+      if (text !== "") {
+        const li = document.createElement("li");
+        li.innerText = text;
+        list.appendChild(li);
+        input.value = ""; 
+      }
+    });
+    
+    resetBtn.addEventListener("click", () => {
+      list.innerHTML = ""; 
+    });
+  </script>
+</body>
+</html>
+
